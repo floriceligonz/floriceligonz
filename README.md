@@ -53,19 +53,26 @@
 
 <h2> Connect with me <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="100px"> </h2>
 
-<a href="https://www.linkedin.com/in/floriceli-gonzalez-282657182/"> 
-  <img width="32px" align="center" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/linked-in-alt.svg"/>
-</a> 
-<a href="mailto:floriruiz77@gmail.com"> 
-  <img width="32px" align="center" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/gmail.svg"/>
-</a> 
-<a href="https://github.com/floriceligonz"> 
-  <img width="32px" align="center" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/github.svg"/>
+<p align="center">
+
+<a href="https://www.linkedin.com/in/floriceli-gonzalez-282657182/" target="_blank">
+  <img width="48px" height="48px" style="border-radius:50%; margin:5px;" src="https://cdn-icons-png.flaticon.com/512/174/174857.png"/>
 </a>
+
+<a href="mailto:floriruiz77@gmail.com">
+  <img width="48px" height="48px" style="border-radius:50%; margin:5px;" src="https://cdn-icons-png.flaticon.com/512/281/281769.png"/>
+</a>
+
+<a href="https://github.com/floriceligonz" target="_blank">
+  <img width="48px" height="48px" style="border-radius:50%; margin:5px;" src="https://cdn-icons-png.flaticon.com/512/25/25231.png"/>
+</a>
+
+</p>
+
 
 ---
 
-[![Mi GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=floriceligonz&theme=tokyonight)](https://git.io/praveenscience)
+[![Mi GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=floriceligonz&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 | ![Mis stats](https://github-readme-stats.vercel.app/api?username=floriceligonz&show_icons=true&theme=tokyonight) | ![Mi streak](https://github-readme-streak-stats.herokuapp.com/?user=floriceligonz&theme=tokyonight) |
 | --- | --- |
